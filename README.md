@@ -37,12 +37,15 @@ Object-Detection/
 ├── object_detection.py
 ├── requirements.txt
 ├── coco_labels.txt
+├── README.md
 ├── model/
+│   ├── checkpoint/
 │   ├── saved_model/
-│   └── checkpoint/
+│   │   ├── saved_model.pb
+│   │   └── variables/
+│   └── pipeline.config
 ├── images/
-├── output/
-└── README.md
+└── output/
 ```
 
 ---
